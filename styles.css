@@ -71,9 +71,9 @@ button:active {
     opacity: 0.8;
 }
 
-@media screen, (max-width: 900px){
+@media screen and (max-width: 900px){
     img {
-        width: 80vw;
+        width: 70vw;
     }
 
     h2 {
